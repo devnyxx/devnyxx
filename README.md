@@ -1,16 +1,26 @@
-## Hi there 👋
+<div align="center">
+  <h2>Hi there 👋! I'm devnyxx.</h2>
+  <p>Software developer focused on systems programming, tooling, and building clean software.</p>
+</div>
 
-<!--
-**devnyxx/devnyxx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br/>
 
-Here are some ideas to get you started:
+<div align="center">
+  <img src="https://gist.githubusercontent.com/vininjr/d29bb07bdadb41e4b0923bc8fa748b1a/raw/88f20c9d749d756be63f22b09f3c4ac570bc5101/programming.gif" width="400" alt="Coding animation" />
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/>
+
+### About
+
+- 💻 Working mostly with systems, backend, and developer tools
+- 🔧 Interested in low-level programming, performance, and software architecture
+- 📚 Always exploring new paradigms, compilers, and engineering fundamentals
+
+<br/>
+
+### Languages & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,rust,python,ts,git,linux,vscode" alt="Languages and tools" />
+</p>
